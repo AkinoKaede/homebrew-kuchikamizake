@@ -1,6 +1,6 @@
 cask "kelivo" do
-  version "1.3.7,89"
-  sha256 "54e44c26d0d0068bd97abf1174a00ab77afa03ec2db0ca66460a1f726d1e0fed"
+  version "1.3.8,91"
+  sha256 "c4c611ee61bbad3028eb8258033df72608ae857b2c1466f1f8dadda46060a85b"
 
   url "https://github.com/Chevey339/kelivo/releases/download/v#{version.csv.first}/Kelivo_macos_#{version.csv.first}%2B#{version.csv.second}.dmg"
   name "Kelivo"
